@@ -41,18 +41,3 @@ The workflow reads `RELEASE_NOTES.md` for release body content.
 On tag pushes, a separate workflow builds and publishes a container image to GHCR:
 
 - https://github.com/Huzefaaa2/terraform-guardrail/pkgs/container/terraform-guardrail
-
-
-## Container Image
-
-Pull the latest image:
-
-```bash
-docker pull ghcr.io/huzefaaa2/terraform-guardrail:v0.2.7
-```
-
-Run it:
-
-```bash
-docker run --rm -p 8080:8080 ghcr.io/huzefaaa2/terraform-guardrail:v0.2.7
-```
