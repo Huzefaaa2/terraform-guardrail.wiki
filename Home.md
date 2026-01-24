@@ -29,3 +29,10 @@ compliance rules, and deployment guides for the CLI, MCP server, and Streamlit U
 | Provider metadata | Yes | Yes |
 | Snippet generation | Yes | No |
 | Multi-file scan | Yes (directory) | Yes (upload up to 10) |
+
+
+## Container Tag Example
+
+```bash
+docker pull ghcr.io/huzefaaa2/terraform-guardrail:v0.2.7
+```
