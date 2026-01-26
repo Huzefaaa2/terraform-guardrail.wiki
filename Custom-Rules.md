@@ -104,6 +104,34 @@ Host your bundle and register it in `registry.json`, then run:
 terraform-guardrail scan ./infra --policy-bundle my-bundle
 ```
 
+## CI/CD usage
+
+### GitHub Actions (local bundle)
+
+```yaml
+- uses: ./.github/actions/guardrail
+  with:
+    path: .
+    install_source: repo
+    policy_bundle_path: ./policies/my-bundle.tar.gz
+```
+
+### GitLab CI (local bundle)
+
+```yaml
+variables:
+  TERRAFORM_GUARDRAIL_POLICY_BUNDLE_PATH: "./policies/my-bundle.tar.gz"
+```
+
+### Azure DevOps (local bundle)
+
+```yaml
+- template: .azure/terraform-guardrail.yml
+  parameters:
+    path: "infra"
+    policyBundlePath: "./policies/my-bundle.tar.gz"
+```
+
 ### Local registry template
 
 Use the local registry template to host private bundles:
