@@ -5,6 +5,8 @@ and guardrail platform that enforces architectural intent, compliance, and platf
 directly inside CI/CD. It runs outside Terraform, exposes provider context, and enforces guardrails
 that prevent bad state before apply.
 
+It offers an easy way to generate valid Terraform code and ensure compliance. This tool helps your team manage cloud resources more effectively. With a user-friendly CLI and a minimal web UI, you do not need a technical background to get started.
+
 ## Quick Install
 
 ```bash
