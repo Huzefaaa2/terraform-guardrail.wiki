@@ -61,7 +61,7 @@ flowchart LR
     DEV[Developer] --> CLI[CLI]
     DEV --> UI[Streamlit UI]
     DEV --> API[REST API]
-    DEV --> MCP["Multi-Cloud Policy (MCP) for AI Assistants"]
+    DEV --> MCP[Multi-Cloud Policy (MCP) for AI Assistants]
     DEV --> CI[GitHub Action]
     DEV --> ADO[Azure DevOps]
     CLI --> GUARDRAIL
