@@ -3,8 +3,18 @@
 Minor releases deliver increments within each major deliverable. Major releases group outcomes by
 phase.
 
-Latest delivered major release: [v3.0.0 Ecosystem Release](Release-v3.0.0).
-Next development track: v4.0 Intelligent.
+Latest delivered major release: [v5.0.0 Autonomous Governance Release](Release-v5.0.0).
+Current status: v5.0.0 is published; the next major roadmap track has not started yet.
+
+## Version Overview
+
+| Version | Image | Short details |
+| --- | --- | --- |
+| v1.0 Foundation | ![v1 Foundation](https://raw.githubusercontent.com/Huzefaaa2/terraform-guardrail/main/docs/assets/terraguard-v1-foundation.svg) | Registry, packaging, CI templates, policy layering, custom rules, and the first installable guardrail foundation. |
+| v2.0 Enterprise | ![v2 Enterprise](https://raw.githubusercontent.com/Huzefaaa2/terraform-guardrail/main/docs/assets/terraguard-v2-enterprise.svg) | Enterprise policy authoring, metadata, org baselines, group enforcement, drift prevention, and audit evidence export. |
+| v3.0 Ecosystem | ![v3 Ecosystem](https://raw.githubusercontent.com/Huzefaaa2/terraform-guardrail/main/docs/assets/terraguard-v3-ecosystem.svg) | Policy packs, Guardrails-as-a-Service, cross-provider invariants, reference implementations, and contribution governance. |
+| v4.0 Intelligent | ![v4 Intelligent](https://raw.githubusercontent.com/Huzefaaa2/terraform-guardrail/main/docs/assets/terraguard-v4-intelligent.svg) | Context-aware evaluation, suggested fixes, explainability, SARIF/JUnit output, CI comments, and policy waivers. |
+| v5.0 Autonomous Governance | ![v5 Autonomous Governance](https://raw.githubusercontent.com/Huzefaaa2/terraform-guardrail/main/docs/assets/terraguard-v5-autonomous.svg) | Remediation plans, patch bundles, GitHub PR automation, scheduled scans, evidence schedules, background runners, and trend dashboards. |
 
 Legend: <span style="color: green">✅ Delivered</span> • <span style="color: orange">🚧 Planned</span>
 
@@ -18,7 +28,7 @@ Legend: <span style="color: green">✅ Delivered</span> • <span style="color: 
 | Policy versioning + audit trail | <span style="color: green">✅ Delivered (1.0.x)</span> |  |  |  | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Policy-Registry) |
 | Registry service image (GHCR) | <span style="color: green">✅ Delivered (1.0.x)</span> |  |  |  | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Packaging) |
 | Homebrew package (macOS) | <span style="color: green">✅ Delivered (1.0.x)</span> |  |  |  | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Packaging) |
-| Chocolatey package (Windows) | <span style="color: green">✅ Delivered (1.0.x)</span> |  |  |  | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Packaging) |
+| Windows install via PyPI | <span style="color: green">✅ Delivered (0.2.x)</span> |  |  |  | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Packaging) |
 | Linux install script (curl \| bash) | <span style="color: green">✅ Delivered (1.0.x)</span> |  |  |  | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Packaging) |
 | GitLab CI templates | <span style="color: green">✅ Delivered (1.0.x)</span> |  |  |  | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/GitLab-CI) |
 | Azure DevOps / Pipeline extension | <span style="color: green">✅ Delivered (1.0.x)</span> |  |  |  | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Azure-DevOps) |
@@ -36,5 +46,22 @@ Legend: <span style="color: green">✅ Delivered</span> • <span style="color: 
 | Cross-provider invariant enforcement |  |  | <span style="color: green">✅ Delivered (v3.0 development)</span> |  | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Cross-Provider-Invariants) |
 | Guardrails-as-a-Service API |  |  | <span style="color: green">✅ Delivered (v3.0 development)</span> |  | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Guardrails-as-a-Service) |
 | Enterprise policy packs |  |  | <span style="color: green">✅ Delivered (v3.0 development)</span> |  | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Policy-Packs) |
-| Context-aware evaluation |  |  |  | <span style="color: orange">🚧 Planned</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Context-Aware-Evaluation) |
-| Suggested fixes + recommendations |  |  |  | <span style="color: orange">🚧 Planned</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Suggested-Fixes) |
+| Context-aware evaluation |  |  |  | <span style="color: green">✅ Delivered (v4.0 development)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Context-Aware-Evaluation) |
+| Suggested fixes + recommendations |  |  |  | <span style="color: green">✅ Delivered (v4.0 development)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Suggested-Fixes) |
+| Explainability reports + CI comment output |  |  |  | <span style="color: green">✅ Delivered (v4.0 development)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Explainability-Reports) |
+| Enterprise SARIF/JUnit bridge |  |  |  | <span style="color: green">✅ Delivered (v4.0 development)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Enterprise-SARIF-JUnit) |
+| Policy waivers and exceptions |  |  |  | <span style="color: green">✅ Delivered (v4.0 development)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Policy-Waivers) |
+
+## v5.0 Autonomous Governance
+
+| Deliverable | Status | Docs |
+| --- | --- | --- |
+| Remediation plans + PR-ready fix guidance | <span style="color: green">✅ Delivered (v5.0 foundation)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Autonomous-Governance) |
+| Governance health reporting | <span style="color: green">✅ Delivered (v5.0 foundation)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Autonomous-Governance) |
+| Scheduled governance scan configuration | <span style="color: green">✅ Delivered (v5.0 foundation)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Autonomous-Governance) |
+| Scheduled multi-repo background runner | <span style="color: green">✅ Delivered (v5.0 foundation)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Autonomous-Governance) |
+| Remediation patch bundle scaffold | <span style="color: green">✅ Delivered (v5.0 foundation)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Autonomous-Governance) |
+| GitHub pull request automation | <span style="color: green">✅ Delivered (v5.0 foundation)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Autonomous-Governance) |
+| Evidence scheduling | <span style="color: green">✅ Delivered (v5.0 foundation)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Autonomous-Governance) |
+| Background runner scaffold | <span style="color: green">✅ Delivered (v5.0 foundation)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Autonomous-Governance) |
+| Governance trend dashboard | <span style="color: green">✅ Delivered (v5.0 foundation)</span> | [Docs](https://github.com/Huzefaaa2/terraform-guardrail/wiki/Autonomous-Governance) |
