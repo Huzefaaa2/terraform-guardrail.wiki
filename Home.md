@@ -5,6 +5,10 @@ and guardrail platform that enforces architectural intent, compliance, and platf
 directly inside CI/CD. It runs outside Terraform, exposes provider context, and enforces guardrails
 that prevent bad state before apply.
 
+Enterprise case studies: https://github.com/Huzefaaa2/terraform-guardrail/wiki/Enterprise-Case-Studies
+
+v1-v5 Full platform live app: https://terraform-guardrail-platform.streamlit.app/
+
 ## Latest Release and Roadmap
 
 **Latest release: v5.0.0 Autonomous Governance**
