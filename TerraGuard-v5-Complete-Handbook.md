@@ -1,8 +1,15 @@
 # Terraform Guardrail Multi-Cloud Policy (MCP) (TerraGuard) v5.0 Complete Handbook
 
+![TerraGuard v5.0 Autonomous Terraform Governance brand banner](https://raw.githubusercontent.com/Huzefaaa2/terraform-guardrail/main/docs/assets/brand/terraguard_logo_cinematic_brand_card_4k.png)
+
 Terraform Guardrail Multi-Cloud Policy (MCP), also called TerraGuard, is an enterprise Terraform governance platform for teams that need consistent infrastructure standards across AWS, Azure, GCP, Kubernetes, Helm, OCI, Vault, Alicloud, VMware, vSphere, and hybrid estates. Version 5.0 moves the product from scanning and explaining Terraform risk into an autonomous governance loop: evaluate, explain, remediate, export evidence, schedule recurrence, and report trends.
 
 This handbook is written as a zero-to-hero guide. A beginner can use it to understand why TerraGuard exists and run a first scan. A platform engineer can use it to design policy baselines, CI gates, and evidence workflows. A governance lead can use it to explain where TerraGuard fits beside Terraform Cloud, Sentinel, Checkov, TFLint, tfsec, Terrascan, OPA, and cloud-native controls.
+
+The TerraGuard brand uses a shielded TG monogram for Terraform guardrails, multi-cloud policy, and
+autonomous governance. The shield represents the governance boundary, the T represents Terraform
+infrastructure blocks, the G arc represents the guardrail decision loop, the nodes represent
+multi-cloud policy surfaces, and the bottom rails represent pass, warn, and block decisions.
 
 ![Terraform Guardrail five-version enterprise journey](https://raw.githubusercontent.com/Huzefaaa2/terraform-guardrail/main/docs/assets/terraguard-five-version-journey.svg)
 

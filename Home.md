@@ -1,5 +1,7 @@
 # Terraform Guardrail Multi-Cloud Policy (MCP) (TerraGuard) Wiki
 
+![TerraGuard v5.0 Autonomous Terraform Governance brand banner](https://raw.githubusercontent.com/Huzefaaa2/terraform-guardrail/main/docs/assets/brand/terraguard_logo_cinematic_brand_card_4k.png)
+
 Terraform Guardrail Multi-Cloud Policy (MCP) (TerraGuard) is an enterprise-grade IaC governance
 and guardrail platform that enforces architectural intent, compliance, and platform standards
 directly inside CI/CD. It runs outside Terraform, exposes provider context, and enforces guardrails
@@ -23,6 +25,15 @@ flowchart LR
     PRACTICE --> PLATFORM["Build policy baselines"]
     PLATFORM --> EXPERT["Operate autonomous governance"]
 ```
+
+## Brand System
+
+TerraGuard uses a shielded TG monogram for Terraform guardrails, multi-cloud policy, and
+autonomous governance. The brand system uses navy, cyan, blue, violet, green, and amber to reflect
+governance boundaries, policy decisions, remediation, evidence, and enforcement.
+
+- [TerraGuard Brand System](Brand-System)
+- Brand assets: https://github.com/Huzefaaa2/terraform-guardrail/tree/main/docs/assets/brand
 
 Enterprise case studies: https://github.com/Huzefaaa2/terraform-guardrail/wiki/Enterprise-Case-Studies
 

@@ -3,6 +3,7 @@
 ## E-Book
 
 - [Complete v5.0 Handbook](TerraGuard-v5-Complete-Handbook)
+- [Brand System](Brand-System)
 - [Architecture](Architecture)
 - [Diagrams](Diagrams)
 - [Comparison](Comparison)
