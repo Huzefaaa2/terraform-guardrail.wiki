@@ -5,6 +5,25 @@ and guardrail platform that enforces architectural intent, compliance, and platf
 directly inside CI/CD. It runs outside Terraform, exposes provider context, and enforces guardrails
 that prevent bad state before apply.
 
+## Complete v5.0 E-Book
+
+Start here for the full beginner-to-expert handbook:
+
+- [Terraform Guardrail Multi-Cloud Policy (MCP) (TerraGuard) v5.0 Complete Handbook](TerraGuard-v5-Complete-Handbook)
+
+The handbook covers the introduction, architecture, CLI, GUI, REST API, MCP server, rule catalog,
+policy registry, enterprise governance, CI/CD, cloud and on-premise support, evidence, drift,
+remediation, industry rollout patterns, competitive positioning, and appendices for commands,
+API routes, and rules.
+
+```mermaid
+flowchart LR
+    START["Beginner"] --> HANDBOOK["v5.0 Complete Handbook"]
+    HANDBOOK --> PRACTICE["Run scans and CI gates"]
+    PRACTICE --> PLATFORM["Build policy baselines"]
+    PLATFORM --> EXPERT["Operate autonomous governance"]
+```
+
 Enterprise case studies: https://github.com/Huzefaaa2/terraform-guardrail/wiki/Enterprise-Case-Studies
 
 v1-v5 Full platform live app: https://terraform-guardrail-platform.streamlit.app/
